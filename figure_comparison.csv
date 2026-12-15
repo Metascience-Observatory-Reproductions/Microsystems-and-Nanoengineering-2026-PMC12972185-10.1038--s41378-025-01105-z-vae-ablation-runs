@@ -1,0 +1,26 @@
+figure,element,file,plotted,file_values,paired,agree,tolerance,max_abs_diff,note
+Fig. 5c,"Loss_Baseline (λ₁=1.0, λ₂=0.1, λ₃=0.5)",ablation_study_loss_curves.csv,462,500,461,461,±0.001 loss,1.5e-05,461 distinct epochs plotted; 1 vertices between epochs
+Fig. 5c,"Loss_Low λ₁ (0.5, 0.1, 0.5)",ablation_study_loss_curves.csv,456,500,456,456,±0.001 loss,1.3e-05,456 distinct epochs plotted; 0 vertices between epochs
+Fig. 5c,"Loss_High λ₁ (2.0, 0.1, 0.5)",ablation_study_loss_curves.csv,454,500,453,453,±0.001 loss,1.3e-05,453 distinct epochs plotted; 1 vertices between epochs
+Fig. 5c,"Loss_High λ₂ (1.0, 0.5, 0.5)",ablation_study_loss_curves.csv,456,500,456,456,±0.001 loss,2.0e-05,456 distinct epochs plotted; 0 vertices between epochs
+Fig. 5c,"Loss_Low λ₂ (1.0, 0.01, 0.5)",ablation_study_loss_curves.csv,479,500,478,478,±0.001 loss,1.4e-05,478 distinct epochs plotted; 1 vertices between epochs
+Fig. 5c,"Loss_High λ₃ (1.0, 0.1, 1.0)",ablation_study_loss_curves.csv,469,500,469,469,±0.001 loss,1.9e-05,469 distinct epochs plotted; 0 vertices between epochs
+Fig. 5c,"Loss_No λ₃ (1.0, 0.1, 0.0)",ablation_study_loss_curves.csv,477,500,477,477,±0.001 loss,1.5e-05,477 distinct epochs plotted; 0 vertices between epochs
+Fig. 10c,Standard VAE: q1,box_plot_data.csv,1,10,1,1,±0.01 %,5.2e-06,"figure 7.927, file 7.927"
+Fig. 10c,Standard VAE: median,box_plot_data.csv,1,10,1,1,±0.01 %,4.7e-06,"figure 8.396, file 8.396"
+Fig. 10c,Standard VAE: q3,box_plot_data.csv,1,10,1,1,±0.01 %,9.1e-06,"figure 8.677, file 8.677"
+Fig. 10c,Standard VAE: whisker_lo,box_plot_data.csv,1,10,1,1,±0.01 %,5.1e-06,"figure 7.515, file 7.515"
+Fig. 10c,Standard VAE: whisker_hi,box_plot_data.csv,1,10,1,1,±0.01 %,2.3e-05,"figure 9.170, file 9.170"
+Fig. 10c,Standard VAE: outliers,box_plot_data.csv,0,0,0,0,±0.01 %,,"figure [], file []"
+Fig. 10c,VAE + Level Set: q1,box_plot_data.csv,1,10,1,1,±0.01 %,2.2e-05,"figure 5.050, file 5.050"
+Fig. 10c,VAE + Level Set: median,box_plot_data.csv,1,10,1,1,±0.01 %,3.5e-05,"figure 5.215, file 5.215"
+Fig. 10c,VAE + Level Set: q3,box_plot_data.csv,1,10,1,1,±0.01 %,7.9e-06,"figure 5.502, file 5.502"
+Fig. 10c,VAE + Level Set: whisker_lo,box_plot_data.csv,1,10,1,1,±0.01 %,3.4e-06,"figure 4.904, file 4.904"
+Fig. 10c,VAE + Level Set: whisker_hi,box_plot_data.csv,1,10,1,1,±0.01 %,4.6e-06,"figure 5.648, file 5.648"
+Fig. 10c,VAE + Level Set: outliers,box_plot_data.csv,1,1,1,1,±0.01 %,7.5e-06,"figure [np.float64(6.201)], file [np.float64(6.201)]"
+Fig. 10c,VLSet-AE (Full Model): q1,box_plot_data.csv,1,10,1,1,±0.01 %,2.5e-05,"figure 3.336, file 3.336"
+Fig. 10c,VLSet-AE (Full Model): median,box_plot_data.csv,1,10,1,1,±0.01 %,7.1e-06,"figure 3.677, file 3.677"
+Fig. 10c,VLSet-AE (Full Model): q3,box_plot_data.csv,1,10,1,1,±0.01 %,8.4e-06,"figure 4.097, file 4.097"
+Fig. 10c,VLSet-AE (Full Model): whisker_lo,box_plot_data.csv,1,10,1,1,±0.01 %,2.3e-05,"figure 3.120, file 3.120"
+Fig. 10c,VLSet-AE (Full Model): whisker_hi,box_plot_data.csv,1,10,1,1,±0.01 %,1.0e-05,"figure 4.735, file 4.735"
+Fig. 10c,VLSet-AE (Full Model): outliers,box_plot_data.csv,0,0,0,0,±0.01 %,,"figure [], file []"

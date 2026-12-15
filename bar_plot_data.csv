@@ -1,0 +1,4 @@
+Model,Avg. Error (%),Accuracy (%),Correlation Coeff.,Training Time (s),Inference Time (s)
+Standard VAE,8.12,85.6,0.962,35.4,2.8
+VAE + Level Set,5.27,90.2,0.981,28.7,2.1
+VLSet-AE (Full Model),3.65,94.3,0.998,20.0,1.2
